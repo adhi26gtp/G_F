@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Beloved | World Girlfriend Day</title>
+    <!-- Google Fonts: Cormorant Garamond (Serif display) and Jost (Clean sans-serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Jost:wght@300;400;500;600&family=Alex+Brush&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor-dot" id="cursor-dot"></div>
+    <div class="custom-cursor-ring" id="cursor-ring"></div>
+
+    <!-- Subtle Texture Overlay -->
+    <div class="grain-overlay"></div>
+
+    <!-- CSS Particle Layer -->
+    <div class="particles-container" id="particles-container">
+        <!-- Floating petals will be rendered here via CSS animations -->
+    </div>
+
+    <!-- Music Toast Prompt -->
+    <div class="music-toast" id="music-toast">
+        <span>Tap to begin our story 💫</span>
+    </div>
+
+    <!-- Floating Audio Control -->
+    <div class="audio-control-container">
+        <button class="audio-toggle-btn" id="audio-toggle-btn" aria-label="Toggle Background Music">
+            <!-- Music icon SVG -->
+            <svg class="icon-music" viewBox="0 0 24 24" width="20" height="20">
+                <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h6V3H12z"/>
+            </svg>
+            <!-- Mute diagonal line overlay (visible when muted) -->
+            <div class="mute-line" id="mute-line"></div>
+            
+            <!-- Animated Equalizer Bars -->
+            <div class="equalizer" id="equalizer">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </button>
+    </div>
+
+    <!-- Hidden HTML5 Audio Element -->
+    <audio id="bg-music" loop preload="auto">
+        <source src="asset/love.mpeg" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <main class="page-container">
+
+        <!-- Hero Section -->
+        <section class="section-hero" id="hero">
+            <div class="hero-content">
+                <span class="hero-pretitle scroll-reveal">AUGUST 1ST / WORLD GIRLFRIEND DAY</span>
+                <h1 class="hero-title scroll-reveal">SWETHA</h1>
+                <p class="hero-subtitle scroll-reveal">You are my today and all of my tomorrows.</p>
+                <div class="scroll-indicator scroll-reveal">
+                    <span>Scroll to explore</span>
+                    <div class="arrow-down"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Countdown / Time Since Section -->
+        <section class="section-timer scroll-reveal" id="timer-section">
+            <div class="section-container">
+                <h2 class="section-title text-center">Every Single Second</h2>
+                <p class="section-subtitle text-center">The time I've spent loving you so far</p>
+                
+                <!-- PLACEHOLDER: Set your start date in the data-start-date attribute (YYYY-MM-DD) -->
+                <div class="timer-container" id="love-timer" data-start-date="2023-11-14">
+                    <div class="timer-segment">
+                        <span class="time-value" id="days">00</span>
+                        <span class="time-label">Days</span>
+                    </div>
+                    <div class="timer-divider">:</div>
+                    <div class="timer-segment">
+                        <span class="time-value" id="hours">00</span>
+                        <span class="time-label">Hours</span>
+                    </div>
+                    <div class="timer-divider">:</div>
+                    <div class="timer-segment">
+                        <span class="time-value" id="minutes">00</span>
+                        <span class="time-label">Minutes</span>
+                    </div>
+                    <div class="timer-divider">:</div>
+                    <div class="timer-segment">
+                        <span class="time-value" id="seconds">00</span>
+                        <span class="time-label">Seconds</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reasons I Love You Section -->
+        <section class="section-reasons" id="reasons">
+            <div class="section-container">
+                <h2 class="section-title text-center scroll-reveal">Why You Are My Favorite Person</h2>
+                <p class="section-subtitle text-center scroll-reveal">Just a few of the infinite reasons...</p>
+
+                <!-- Asymmetric Staggered Card Layout -->
+                <div class="reasons-grid">
+                    <!-- PLACEHOLDERS: Personalize each card's content -->
+                    <div class="reason-card card-tall scroll-reveal">
+                        <div class="card-number">01</div>
+                        <h3 class="card-title">Your Infinite Kindness</h3>
+                        <p class="card-text">The way you care for those around you, and how your presence instantly turns a gray day into a canvas of warm sunshine.</p>
+                        <div class="card-accent-line"></div>
+                    </div>
+
+                    <div class="reason-card card-wide scroll-reveal">
+                        <div class="card-number">02</div>
+                        <h3 class="card-title">How You Laugh</h3>
+                        <p class="card-text">It is my favorite melody in the entire world. A pure, musical sound that sweeps away all my worries and fills my heart with joy.</p>
+                        <div class="card-accent-line"></div>
+                    </div>
+
+                    <div class="reason-card scroll-reveal">
+                        <div class="card-number">03</div>
+                        <h3 class="card-title">Your Brilliant Mind</h3>
+                        <p class="card-text">The effortless depth of your thoughts, your passion for learning, and how you inspire me to be the best version of myself every single day.</p>
+                        <div class="card-accent-line"></div>
+                    </div>
+
+                    <div class="reason-card card-tall scroll-reveal">
+                        <div class="card-number">04</div>
+                        <h3 class="card-title">The Comfort in Your Silence</h3>
+                        <p class="card-text">Even when we don't say a single word, just being next to you is the most peaceful place in the world. Home isn't a place; it's a person, and for me, it's you.</p>
+                        <div class="card-accent-line"></div>
+                    </div>
+
+                    <div class="reason-card scroll-reveal">
+                        <div class="card-number">05</div>
+                        <h3 class="card-title">Your Fierce Strength</h3>
+                        <p class="card-text">The grace with which you handle every challenge, standing tall and moving forward with courage. I admire your heart more than words can express.</p>
+                        <div class="card-accent-line"></div>
+                    </div>
+
+                    <div class="reason-card card-wide scroll-reveal">
+                        <div class="card-number">06</div>
+                        <h3 class="card-title">The Way You Dream</h3>
+                        <p class="card-text">You see the magic in small things, and the endless possibilities in the future. Sharing a vision of tomorrow with you is my most cherished adventure.</p>
+                        <div class="card-accent-line"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Photo Memories Section -->
+        <section class="section-memories" id="memories">
+            <div class="section-container">
+                <h2 class="section-title text-center scroll-reveal">Moments Caught In Time</h2>
+                <p class="section-subtitle text-center scroll-reveal">Snapshots of the beautiful memories we've created together</p>
+
+                <!-- Polaroid Gallery with overlapping tilted arrangement -->
+                <div class="polaroid-gallery">
+                    <!-- PLACEHOLDERS: Replace inline styles with your image URLs inside the img tags -->
+                    
+                    <div class="polaroid-wrapper rot-left scroll-reveal">
+                        <div class="polaroid-card">
+                            <div class="polaroid-img-container">
+                                <img src="asset/adhiii.jpeg" alt="Where our story began" class="polaroid-img">
+                            </div>
+                            <div class="polaroid-caption">Where our story began... ☕</div>
+                        </div>
+                    </div>
+
+                    <div class="polaroid-wrapper rot-right scroll-reveal">
+                        <div class="polaroid-card">
+                            <div class="polaroid-img-container">
+                                <img src="asset/swe.jpeg" alt="That spontaneous weekend getaway" class="polaroid-img">
+                            </div>
+                            <div class="polaroid-caption">Still falling for you, every single day 🌹</div>
+                        </div>
+                    </div>
+
+                    <div class="polaroid-wrapper rot-left-slight scroll-reveal">
+                        <div class="polaroid-card">
+                            <div class="polaroid-img-container">
+                                <img src="asset/roses.jpeg" alt="Golden hour smiles" class="polaroid-img">
+                            </div>
+                            <div class="polaroid-caption">The world glowed because you smiled 🌎</div>
+                        </div>
+                    </div>
+
+                    <div class="polaroid-wrapper rot-right-slight scroll-reveal">
+                        <div class="polaroid-card">
+                            <div class="polaroid-img-container">
+                                <img src="asset/we.jpeg" alt="Stargazing and dreaming big" class="polaroid-img">
+                            </div>
+                            <div class="polaroid-caption">🌙 Dreaming of forever with you.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Love Letter Section -->
+        <section class="section-letter" id="letter">
+            <div class="section-container">
+                <h2 class="section-title text-center scroll-reveal">Written From The Heart</h2>
+                <p class="section-subtitle text-center scroll-reveal">A letter just for your eyes...</p>
+
+                <!-- Letter / Envelope Mockup Container -->
+                <div class="letter-envelope-container scroll-reveal">
+                    <!-- Envelope flap effect top -->
+                    <div class="envelope-accent"></div>
+                    
+                    <!-- Love Letter Card Panel (looks like luxury parchment paper) -->
+                    <div class="letter-paper">
+                        <div class="letter-header">
+                            <span class="letter-date">August 1, 2026</span>
+                            <span class="letter-salutation">My Dearest,</span>
+                        </div>
+                        <div class="letter-body">
+                            <!-- PLACEHOLDERS: Personalize your letter text here -->
+                            <p>From the moment you entered my life, you changed it in ways I can never fully put into words. You brought with you a quiet warmth, an understanding, and a joy that I had never known before. Every conversation with you is my favorite, and every moment by your side feels like home.</p>
+                            <p>This page is just a tiny window into how much I cherish you. On this World Girlfriend Day, I want to remind you that your presence in this world makes it infinitely more beautiful, kind, and bright. Thank you for your love, your laugh, and for simply being you.</p>
+                            <p>No matter where life leads us, my heart will always belong to you. I love you, now and always.</p>
+                        </div>
+                        <div class="letter-footer">
+                            <span class="letter-closing">Yours forever,</span>
+                            <!-- PLACEHOLDER: Replace with your name -->
+                            <span class="letter-signature">Aadhii</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Closing / Candle Section -->
+        <section class="section-closing scroll-reveal" id="closing">
+            <div class="closing-content">
+                <h2 class="closing-title">To Many More Chapters Together</h2>
+                
+                <!-- Animated Candle / Flame effect -->
+                <div class="candle-container">
+                    <div class="candle">
+                        <div class="candle-wick"></div>
+                        <div class="candle-flame"></div>
+                    </div>
+                    <div class="candle-glow"></div>
+                </div>
+                
+                <p class="closing-tagline">Happy World Girlfriend Day, my love.</p>
+                
+                <!-- Small pulsing heart -->
+                <div class="pulsing-heart-container">
+                    <svg class="pulsing-heart" viewBox="0 0 24 24" width="24" height="24">
+                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
